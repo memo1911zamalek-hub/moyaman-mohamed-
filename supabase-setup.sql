@@ -1,4 +1,4 @@
--- Replace OWNER_EMAIL_HERE with your exact admin email before running.
+-- Replace memo1911zamalek@gmail.com with your exact admin email before running.
 create table if not exists public.portfolio_items (
  id uuid primary key default gen_random_uuid(), title text not null,
  category text not null default 'Creative Design', description text not null default '',
